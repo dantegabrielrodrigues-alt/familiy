@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minha Loja</title>
+<meta name="description" content="Produtos selecionados com entrega rápida. Peça pelo WhatsApp.">
+<style>
+  :root {
+    --bg: #fbf8f3;
+    --ink: #1f2430;
+    --muted: #5f6675;
+    --brand: #1f7a5c;
+    --brand-dark: #165a44;
+    --card: #ffffff;
+    --line: #e6e0d6;
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171c;
+      --ink: #eef0f3;
+      --muted: #a2a9b6;
+      --brand: #3bb88b;
+      --brand-dark: #2e9a73;
+      --card: #1c2027;
+      --line: #2b313b;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-weight: 800; font-size: 1.2rem; letter-spacing: -0.02em; }
+  .logo span { color: var(--brand); }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: .95rem; }
+  nav a:hover { color: var(--ink); }
+
+  .hero { padding: 64px 0 48px; }
+  .hero h1 { font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.1; letter-spacing: -0.03em; max-width: 14em; }
+  .hero p { margin-top: 16px; color: var(--muted); font-size: 1.1rem; max-width: 34em; }
+  .btn {
+    display: inline-block; margin-top: 24px; padding: 14px 22px;
+    background: var(--brand); color: #fff; border-radius: 999px;
+    font-weight: 700; text-decoration: none;
+  }
+  .btn:hover { background: var(--brand-dark); }
+  .btn.small { margin-top: 0; padding: 10px 16px; font-size: .9rem; }
+
+  section { padding: 40px 0; }
+  h2 { font-size: 1.6rem; letter-spacing: -0.02em; margin-bottom: 20px; }
+
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 18px; display: flex; flex-direction: column; gap: 8px;
+  }
+  .thumb {
+    height: 140px; border-radius: 10px;
+    background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+    display: grid; place-items: center; color: #fff; font-size: 2.2rem;
+  }
+  .card h3 { font-size: 1.05rem; }
+  .card p { color: var(--muted); font-size: .92rem; flex: 1; }
+  .price { font-weight: 800; font-size: 1.2rem; }
+
+  .perks { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .perk { padding: 18px; border-left: 3px solid var(--brand); }
+  .perk b { display: block; margin-bottom: 4px; }
+  .perk span { color: var(--muted); font-size: .93rem; }
+
+  footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 28px 0; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Minha<span>Loja</span></div>
+    <nav>
+      <a href="#produtos">Produtos</a>
+      <a href="#vantagens">Vantagens</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <div class="hero">
+      <h1>Produtos selecionados, direto no seu WhatsApp.</h1>
+      <p>Escolha o que você gosta, fale com a gente e receba em casa. Atendimento rápido e sem complicação.</p>
+      <a class="btn" href="#produtos">Ver produtos</a>
+    </div>
+
+    <section id="produtos">
+      <h2>Produtos</h2>
+      <div class="grid">
+
+        <article class="card">
+          <div class="thumb" aria-hidden="true">📦</div>
+          <h3>Produto 1</h3>
+          <p>Descrição curta do produto, o que ele faz e por que vale a pena.</p>
+          <div class="price">R$ 49,90</div>
+          <a class="btn small" data-produto="Produto 1" href="#contato">Pedir</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb" aria-hidden="true">🎁</div>
+          <h3>Produto 2</h3>
+          <p>Descrição curta do produto, o que ele faz e por que vale a pena.</p>
+          <div class="price">R$ 79,90</div>
+          <a class="btn small" data-produto="Produto 2" href="#contato">Pedir</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb" aria-hidden="true">🛍️</div>
+          <h3>Produto 3</h3>
+          <p>Descrição curta do produto, o que ele faz e por que vale a pena.</p>
+          <div class="price">R$ 129,90</div>
+          <a class="btn small" data-produto="Produto 3" href="#contato">Pedir</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="vantagens">
+      <h2>Por que comprar aqui</h2>
+      <div class="perks">
+        <div class="perk"><b>Atendimento direto</b><span>Você fala com uma pessoa, não com um robô.</span></div>
+        <div class="perk"><b>Entrega combinada</b><span>Definimos juntos a melhor forma de receber.</span></div>
+        <div class="perk"><b>Compra tranquila</b><span>Tire todas as dúvidas antes de fechar.</span></div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Fale com a gente</h2>
+      <p style="color: var(--muted); margin-bottom: 8px;">Clique no botão e a conversa abre no WhatsApp.</p>
+      <a class="btn" id="zap" href="#">Chamar no WhatsApp</a>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="ano"></span> Minha Loja. Todos os direitos reservados.</div>
+</footer>
+
+<script>
+  // TROQUE pelo seu número, com código do país e DDD, só números. Exemplo: 5562999999999
+  var NUMERO = "5500000000000";
+
+  function link(msg) {
+    return "https://wa.me/" + NUMERO + "?text=" + encodeURIComponent(msg);
+  }
+
+  document.getElementById("zap").href = link("Olá! Vim pelo site e quero saber mais.");
+
+  document.querySelectorAll("[data-produto]").forEach(function (a) {
+    a.href = link("Olá! Quero pedir: " + a.dataset.produto);
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+
+  document.getElementById("ano").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
